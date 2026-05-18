@@ -85,5 +85,5 @@ terraform destroy
 ## Notes
 
 - Terraform state is stored locally by default. For team use, configure a [remote backend](https://developer.hashicorp.com/terraform/language/settings/backends/configuration) (e.g. S3 + DynamoDB or Terraform Cloud).
-- Elasticsearch security (xpack) is disabled for local development. Enable it before any production use.
+- Elasticsearch security (X-Pack) is disabled for local development. Enable it before any production use.
 - The `logging` module depends on `elasticsearch` being ready first — this is handled via `depends_on` in `main.tf`.
